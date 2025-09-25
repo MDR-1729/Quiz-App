@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="home-container" id="home">
+        <header class="quiz-title">
+            <h1>Welcome to the Quiz App! 🧠</h1>
+        </header>
+        <div class="home-content">
+            <p>Test your knowledge and see how you do!</p>
+            <button id="start-quiz">Start Quiz</button>
+        </div>
+    </div>
+
+    <div class="quiz-container" id="quiz" style="display: none;">
+
+        <header class="quiz-title">
+            <h1>Quiz App</h1>
+        </header>
+
+        <div class="quiz-header" id="quiz-content">
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+            <h2 id="question">Question text</h2>
+            <ul>
+                <li>
+                    <input type="radio" name="answer" id="a" class="answer">
+                    <label for="a" id="a_text">Answer</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="b" class="answer">
+                    <label for="b" id="b_text">Answer</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="c" class="answer">
+                    <label for="c" id="c_text">Answer</label>
+                </li>
+                <li>
+                    <input type="radio" name="answer" id="d" class="answer">
+                    <label for="d" id="d_text">Answer</label>
+                </li>
+            </ul>
+        </div>
+
+        <div class="bottom-section">
+            <div class="timer-circle">
+                <span id="timer">15</span>
+            </div>
+            <button id="submit">Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
